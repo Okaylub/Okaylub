@@ -13,9 +13,9 @@ I've been running enterprise networks since 2019, working across Cisco, Juniper,
 *Coming soon. Scripts and tools built from real-world projects are on the way.*
 
 ### 🧰 Stack
-**Networking:** Cisco · Juniper · Ruckus ICX · Aruba · F5 · MSPP · ODXC · Cisco ISE
-**Languages:** Python · GDScript · C# · Lua · Java · JavaScript · HTML · CSS
-**Tools:** SolarWinds · ServiceNow · Remedy · Deltek Costpoint · Taleo · Linux · Git
+- **Networking:** Cisco · Juniper · Ruckus ICX · Aruba · F5 · MSPP · ODXC · Cisco ISE
+- **Languages:** Python · GDScript · C# · Lua · Java · JavaScript · HTML · CSS
+- **Tools:** SolarWinds · ServiceNow · Remedy · Deltek Costpoint · Taleo · Linux · Git
 
 ### 👥 Leadership
 Manage the full hiring and onboarding cycle for a contract site team: reviewing applicants, running interviews, making hiring decisions, and onboarding new staff. Also serve as the point of contact for time-off approvals and timecard review, using Deltek Costpoint and Taleo for workforce management. Previously wrote new-hire training documents and streamlined the onboarding process, with experience managing across networking, cybersecurity, clinical systems, and telecommunications teams.
